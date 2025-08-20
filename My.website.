@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>Kuldeep Chauhan - Personal Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>नमस्ते, मैं Kuldeep Chauhan हूँ 👋</h1>
+  
+  <!-- यहाँ आपकी फोटो -->
+  <img src="kuldeep.jpg" alt="Kuldeep Chauhan" class="profile-photo">
+
+  <p>यह मेरी Personal Website है।</p>
+
+  <h2>मेरे बारे में</h2>
+  <p>मैं एक स्टूडेंट हूँ और मुझे टेक्नोलॉजी में इंटरेस्ट है।</p>
+
+  <h2>Contact</h2>
+  <p>Email: kuldeep@example.com</p>
+</body>
+</html>
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  color: #333;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: darkblue;
+  margin-top: 30px;
+}
+
+.profile-photo {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%; /* फोटो को गोल बनाएगा */
+  border: 3px solid darkblue;
+  margin: 20px 0;
+}
+
+h2 {
+  color: #555;
+}
+
+p {
+  font-size: 18px;
+}
